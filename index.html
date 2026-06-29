@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retired Rockstar • Invest Like a Legend</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #f5c518;
+            --dark: #0a0a0a;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: var(--dark);
+            color: #ddd;
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(10,10,10,0.98);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #222;
+        }
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav-links a {
+            color: #ddd;
+            margin-left: 2.2rem;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .nav-links a:hover { color: var(--gold); }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/2000/1200') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 5.2rem;
+            line-height: 1.05;
+            color: white;
+            font-weight: 900;
+        }
+        .hero .tagline {
+            font-size: 2.1rem;
+            color: var(--gold);
+            margin: 1.5rem 0 2.5rem;
+        }
+        .btn {
+            padding: 18px 52px;
+            background: var(--gold);
+            color: #111;
+            font-size: 1.35rem;
+            font-weight: 800;
+            border-radius: 50px;
+            text-decoration: none;
+            margin: 10px;
+            display: inline-block;
+            transition: all 0.4s;
+        }
+        .btn:hover { transform: scale(1.08); }
+
+        section { padding: 110px 5%; max-width: 1400px; margin: 0 auto; }
+        h2 { font-size: 3.2rem; text-align: center; margin-bottom: 4rem; color: var(--gold); }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 2.5rem;
+        }
+        .card {
+            background: #141414;
+            padding: 3rem 2.5rem;
+            border-radius: 24px;
+            border: 2px solid #222;
+            transition: all 0.4s;
+        }
+        .card:hover {
+            border-color: var(--gold);
+            transform: translateY(-20px);
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 5rem;
+            flex-wrap: wrap;
+            margin: 5rem 0;
+        }
+        .stat-number {
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--gold);
+        }
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .testimonial {
+            background: #141414;
+            padding: 2.5rem;
+            border-radius: 20px;
+            border-left: 6px solid var(--gold);
+        }
+
+        #contact form {
+            max-width: 620px;
+            margin: 3rem auto 0;
+            display: grid;
+            gap: 18px;
+        }
+        input, textarea {
+            padding: 18px 22px;
+            border-radius: 14px;
+            border: none;
+            background: #222;
+            color: white;
+            font-size: 1.1rem;
+        }
+        footer {
+            background: #050505;
+            padding: 5rem 5% 3rem;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">🎸 RETIRED ROCKSTAR</div>
+            <div class="nav-links">
+                <a href="#strategies">Strategies</a>
+                <a href="#results">Results</a>
+                <a href="#stories">Stories</a>
+                <a href="#contact">Join the Tour</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div style="max-width:920px; padding:0 5%;">
+            <h1>RETIRE LIKE A<br>ROCKSTAR</h1>
+            <p class="tagline">High-Octane Investing for Legendary Retirements</p>
+            <p style="font-size:1.4rem; max-width:680px; margin:0 auto 3rem;">
+                Stop saving like an accountant.<br>Start investing like a legend.
+            </p>
+            <a href="#contact" class="btn">START YOUR ENCORE →</a>
+            <a href="#results" class="btn" style="background:transparent; color:white; border:3px solid var(--gold);">SEE THE NUMBERS</a>
+        </div>
+    </section>
+
+    <section id="strategies">
+        <h2>Our Hit Strategies</h2>
+        <div class="services">
+            <div class="card">
+                <h3>🎸 Growth Tour</h3>
+                <p>Concentrated bets in AI, tech, biotech & disruptive innovation.</p>
+                <strong style="color:var(--gold); font-size:1.5rem;">Target: 18–35% Annualized</strong>
+            </div>
+            <div class="card">
+                <h3>🔥 Luxury Income</h3>
+                <p>High-yield dividends, private credit, real estate, and royalties.</p>
+                <strong style="color:var(--gold); font-size:1.5rem;">6–11% Cash Flow + Growth</strong>
+            </div>
+            <div class="card">
+                <h3>🏆 Legacy Portfolio</h3>
+                <p>Balanced aggressive allocation for thrill + protection.</p>
+                <strong style="color:var(--gold); font-size:1.5rem;">Risk-Adjusted Alpha</strong>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" style="background:#111;">
+        <h2>Tour Results (June 2026)</h2>
+        <div class="stats">
+            <div class="stat"><div class="stat-number">+214%</div><p>3-Year Return</p></div>
+            <div class="stat"><div class="stat-number">+58%</div><p>2025–2026 YTD</p></div>
+            <div class="stat"><div class="stat-number">3.4x</div><p>Average Portfolio Growth</p></div>
+        </div>
+    </section>
+
+    <section id="stories">
+        <h2>Rockstar Retirement Stories</h2>
+        <div class="testimonials">
+            <div class="testimonial">"Retired at 49. Portfolio up 187%. Just bought a villa in Portugal." — Mike “Thunder” Reynolds</div>
+            <div class="testimonial">"The only group that gets we want to enjoy life, not just watch numbers." — Sarah Voss</div>
+            <div class="testimonial">"My accountant said I was crazy. Now he wants my broker’s number." — DJ Rico Blaze</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Ready for Your Encore?</h2>
+        <form onsubmit="handleSubmit(event)">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone (optional)">
+            <textarea rows="4" placeholder="Your retirement goals..."></textarea>
+            <button type="submit" class="btn" style="width:100%;">SEND ME THE BLUEPRINT →</button>
+        </form>
+    </section>
+
+    <footer>
+        <p style="font-size:2.2rem; color:var(--gold);">RETIRED ROCKSTAR</p>
+        <p>High-Performance Investing for Legendary Retirements</p>
+        <p style="margin-top:2rem; font-size:0.9rem;">© 2026 Retired Rockstar • Demo Website Only</p>
+    </footer>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert("🎸 Welcome to the club! Your Retirement Rockstar Blueprint is on the way.");
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
